@@ -1,8 +1,8 @@
 import java.util.Random;
 import java.util.Scanner;
 /**
- * Name:מאגי סאחורי ויסמין ספדי
- * ID: 327711241,216055582
+ * Name:מאגי סאחורי 
+ * ID: ,216055582
  * Purpose: תרגיל לכיתה א
  */
 public class Tutorial {
